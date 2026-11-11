@@ -1,0 +1,21 @@
+*Use when the user wants to change something that already exists in the game, such as a vanilla block's value, flame, sound, the skybox or the character.*
+
+Needs:
+- what to change and the new value
+- folder: a mod folder for overrides, e.g. Assets/Overrides
+
+Plan:
+- Find the definition that holds the value
+- Read it to find the field
+- Create the override or copy
+- Write each change
+- Show the result
+
+Steps:
+1. Find the definition that holds the value: find_content with words of the thing and of the definition type, e.g. "IonThruster100 ThrusterEffects". A block has one definition per component: ThrusterDefinition (force), ThrusterEffectsComponentDefinition (flame), BlockEffectsComponentDefinition (sound), PowerableBlockDefinition (name, power, build cost). When unsure which definition holds a value, such as a flame's colour, ask the wiki.
+2. read(def) to find the field.
+3. create_partial(def, "override", folder); values left alone keep following the original. When the mod already has an override of it, the error names that file: write to it instead. When the user wants a new thing next to the original, it is a copy instead: create_partial(def, "copy", folder).
+4. write(override, field, value) for each change.
+
+Show:
+show(the prefab of the block that changed, or the override itself).

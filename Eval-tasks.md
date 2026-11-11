@@ -1,0 +1,41 @@
+The tasks Veronica is tested on in the Editor. Each gives the modder's request, how the simulated modder answers, and what a passing result looks like.
+
+- [Container power question](Eval-ContainerPowerQuestion): If I put thrusters on my container block, will they drain my batteries like the vanilla ion thrusters do?
+- [Flame colour graph](Eval-FlameColourGraph): How is the colour of the ion thruster's flame controlled? Which files are involved?
+- [Flame copy question](Eval-FlameCopyQuestion): I copied the ion thruster's flame particles into my mod and made the copy red, but in game the flame is still blue. What did I do wrong?
+- [Ion Thruster 100 block](Eval-IonThruster100Block): Pick Ion Thruster 100 model from vanilla project and create new thruster block to the mod
+- [Ion thrusters override](Eval-IonThrustersOverride): Make all ion thrusters twice as strong and give them a red flame.
+- [My Antenna](Eval-MyAntenna): Make an antenna block from my MyThruster models.
+- [My Battery](Eval-MyBattery): Make a battery block from my MyThruster models.
+- [My Button Panel](Eval-MyButtonPanel): Make a button panel block from my MyThruster models.
+- [My Cockpit](Eval-MyCockpit): Make a cockpit block from my MyThruster models.
+- [My Connector](Eval-MyConnector): Make a docking connector block from my MyThruster models.
+- [My Container thrust](Eval-MyContainerThrust): Make my container able to thrust, like a small ion thruster.
+- [My door](Eval-MyDoor): I want a sliding door block with two leaves that slide apart. Use my MyThruster model for the frame and for both leaves.
+- [My Drill](Eval-MyDrill): Make a ship drill block from my MyThruster models.
+- [My Fabricator](Eval-MyFabricator): Make a fabricator block from my MyThruster models.
+- [My Gatling](Eval-MyGatling): I want my own gatling gun block, using my MyThruster models, with its own ammo that hits twice as hard as the vanilla gatling ammo. Players should be able to build it in survival.
+- [My Gravity Generator](Eval-MyGravityGenerator): Make a gravity generator block from my MyThruster models. It should give normal floor gravity as soon as it is built.
+- [My Gyro](Eval-MyGyro): Make a gyroscope block from my MyThruster models.
+- [My Landing Gear](Eval-MyLandingGear): Make a landing gear block from my MyThruster models.
+- [My Light](Eval-MyLight): Make a light block from my MyThruster models.
+- [My Mods category](Eval-MyModsCategory): I want my thruster in its own G-Screen category called My Mods.
+- [My Ore Detector](Eval-MyOreDetector): Make an ore detector block from my MyThruster models.
+- [My Reactor](Eval-MyReactor): Make a reactor block from my MyThruster models.
+- [My Sensor](Eval-MySensor): Make a sensor block from my MyThruster models. It should watch a much bigger area than the normal sensor.
+- [My Skybox](Eval-MySkybox): I put six skybox images into my mod. Make them the space background in the game.
+- [My Solar Panel](Eval-MySolarPanel): Make a solar panel block from my MyThruster models.
+- [My Sound Block](Eval-MySoundBlock): Make a sound block from my MyThruster models, so players can play the usual sound block sounds on it.
+- [My spinning ring](Eval-MySpinningRing): My gyroscope block should have a ring that spins while it works. For the ring, reuse my MyThruster model.
+- [My Spotlight](Eval-MySpotlight): I want a spotlight block made from my MyThruster models.
+- [My Tank](Eval-MyTank): Make an oxygen tank block from my MyThruster models.
+- [My Thruster block](Eval-MyThrusterBlock): I imported my thruster model into Assets/MyThruster. Make a new ion thruster block from it.
+- [My Thruster cargo](Eval-MyThrusterCargo): Make my thruster able to hold cargo, like a small container.
+- [My thruster fan](Eval-MyThrusterFan): Give my thruster a fan that spins faster the harder it thrusts. The fan uses my thruster model.
+- [My Thruster tile](Eval-MyThrusterTile): Put my thruster into its own tile in the G-Screen, next to the ion thrusters.
+- [My Timer](Eval-MyTimer): Make a timer block from my MyThruster models. Players should be able to set much longer delays on it than on the normal timer.
+- [My Warhead](Eval-MyWarhead): Make a warhead block from my MyThruster models.
+- [My Welder](Eval-MyWelder): Make a ship welder block from my MyThruster models.
+- [My Wind Turbine](Eval-MyWindTurbine): Make a wind turbine block from my MyThruster models.
+- [Terminal question](Eval-TerminalQuestion): If I give my block storage, can players open it from the terminal? Do I need conveyors for that?
+- [Thruster questions](Eval-ThrusterQuestions): What would I need to make my own thruster block?
