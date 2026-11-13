@@ -1,5 +1,3 @@
-# AI providers
-
 Veronica needs an AI source to think.<br/>There are a number of options, choose one that fits your needs
 
 ## Built-in model
