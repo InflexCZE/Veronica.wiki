@@ -1,8 +1,8 @@
 **[Home](Home)**
 
 
-**[Skills](Skills)** (34)
+**[Skills](Skills)** (36)
 
-**[Game knowledge](Game-knowledge)** (53)
+**[Game knowledge](Game-knowledge)** (55)
 
 **[Eval tasks](Eval-tasks)** (39)

@@ -1,5 +1,6 @@
 Guided modding tasks Veronica follows. Each skill lists what it needs from the modder and the plan it works through.
 
+- [add-item](Skill-add-item): Use when the mod needs a new inventory item, such as a component, ore or other item players carry, craft or drop.
 - [add-skybox](Skill-add-skybox): Use when the user wants their own skybox (space background) in the game.
 - [add-to-gscreen](Skill-add-to-gscreen): Use when a block should appear in a G-Screen place other than its template's family, or in a new tile, subcategory or category.
 - [add-voxel-material](Skill-add-voxel-material): Use when the user wants a new voxel material (the stuff asteroids and terrain are made of) and asteroids made of it.
@@ -12,12 +13,12 @@ Guided modding tasks Veronica follows. Each skill lists what it needs from the m
 - [block-drill](Skill-block-drill): Use when a block should dig terrain and collect ore like a ship drill, one create-block just made or one that already exists; it does not create the block: a new one starts with create-block.
 - [block-gravity](Skill-block-gravity): Use when a block should make artificial gravity like a gravity generator, one create-block just made or one that already exists; it does not create the block: a new one starts with create-block.
 - [block-gyro](Skill-block-gyro): Use when a block should turn the ship like a gyroscope, one create-block just made or one that already exists; it does not create the block: a new one starts with create-block.
-- [block-inventory](Skill-block-inventory): Use when a block should store items, one create-block just made or one that already exists; it does not create the block: a new one starts with create-block.
+- [block-inventory](Skill-block-inventory): Use when a block should store items, or its inventory should hold more, accept other items or connect to conveyors, one create-block just made or one that already exists; it does not create the block: a new one starts with create-block.
+- [block-item-to-resource](Skill-block-item-to-resource): Use when a block should turn an item into power, hydrogen, oxygen or several of them, like a reactor or an O2/H2 generator, or when such a block should make another resource too; for one create-block just made or one that already exists. It does not create the block: a new one starts with create-block.
 - [block-landing-gear](Skill-block-landing-gear): Use when a block should lock the ship to a surface like a landing gear or magnetic plate, one create-block just made or one that already exists; it does not create the block: a new one starts with create-block.
 - [block-light](Skill-block-light): Use when a block should give off light like a lamp, interior light or spotlight, one create-block just made or one that already exists; it does not create the block: a new one starts with create-block.
 - [block-ore-detector](Skill-block-ore-detector): Use when a block should find ore around the ship like an ore detector, one create-block just made or one that already exists; it does not create the block: a new one starts with create-block.
-- [block-production](Skill-block-production): Use when a block should craft items from a queue like a fabricator or assembler, one create-block just made or one that already exists; it does not create the block: a new one starts with create-block.
-- [block-reactor](Skill-block-reactor): Use when a block should make power by burning fuel like a reactor, one create-block just made or one that already exists; it does not create the block: a new one starts with create-block.
+- [block-production](Skill-block-production): Use when a block should craft items from a queue like a fabricator or assembler, or should craft more or faster, one create-block just made or one that already exists; it does not create the block: a new one starts with create-block.
 - [block-sensor](Skill-block-sensor): Use when a block should detect ships, players or objects near it and trigger actions like a sensor, one create-block just made or one that already exists; it does not create the block: a new one starts with create-block.
 - [block-solar](Skill-block-solar): Use when a block should make power from sunlight like a solar panel, one create-block just made or one that already exists; it does not create the block: a new one starts with create-block.
 - [block-sound](Skill-block-sound): Use when a block should play sounds players pick, like a sound block or speaker, one create-block just made or one that already exists; it does not create the block: a new one starts with create-block.
@@ -31,6 +32,7 @@ Guided modding tasks Veronica follows. Each skill lists what it needs from the m
 - [block-welder](Skill-block-welder): Use when a block should weld and repair blocks in front of it like a ship welder, one create-block just made or one that already exists; it does not create the block: a new one starts with create-block.
 - [block-wind-turbine](Skill-block-wind-turbine): Use when a block should make power from wind like a wind turbine, one create-block just made or one that already exists; it does not create the block: a new one starts with create-block.
 - [create-block](Skill-create-block): Use when the user wants a new placeable block, whatever it does: a light, thruster, door or any other; the block-* skills then add its function to the block it makes.
+- [inventory-pull](Skill-inventory-pull): Use when a block's inventory should take items from the conveyors by itself, keeping a stock of them like a reactor keeps its fuel, on a block that already has the inventory.
 - [override-definition](Skill-override-definition): Use when the user wants to change something that already exists in the game, such as a vanilla block's value, flame, sound, the skybox or the character.
 - [replace-character-model](Skill-replace-character-model): Use when the user wants to replace the player character's model, skin materials or jetpack flame position.
 - [subpart-spin](Skill-subpart-spin): Use when a part of a block should spin continuously, such as a ring or fan, while the block works or faster with a thruster's thrust; the part must already be a subpart (block-subpart).

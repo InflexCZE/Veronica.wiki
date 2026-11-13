@@ -6,6 +6,7 @@ The tasks Veronica is tested on in the Editor. Each gives the modder's request, 
 - [Ion Thruster 100 block](Eval-IonThruster100Block): Pick Ion Thruster 100 model from vanilla project and create new thruster block to the mod
 - [Ion thrusters override](Eval-IonThrustersOverride): Make all ion thrusters twice as strong and give them a red flame.
 - [My Antenna](Eval-MyAntenna): Make an antenna block from my MyThruster models.
+- [My Assembler](Eval-MyAssembler): Make an assembler block from my MyThruster models that crafts everything the vanilla assembler does, but twice as fast. It should also craft a new component of mine, a Plasma Coil; its icon is in my MyComponent folder, and when dropped it can use the MyThruster model too.
 - [My Battery](Eval-MyBattery): Make a battery block from my MyThruster models.
 - [My Button Panel](Eval-MyButtonPanel): Make a button panel block from my MyThruster models.
 - [My Cockpit](Eval-MyCockpit): Make a cockpit block from my MyThruster models.
@@ -13,7 +14,6 @@ The tasks Veronica is tested on in the Editor. Each gives the modder's request, 
 - [My Container thrust](Eval-MyContainerThrust): Make my container able to thrust, like a small ion thruster.
 - [My door](Eval-MyDoor): I want a sliding door block with two leaves that slide apart. Use my MyThruster model for the frame and for both leaves.
 - [My Drill](Eval-MyDrill): Make a ship drill block from my MyThruster models.
-- [My Fabricator](Eval-MyFabricator): Make a fabricator block from my MyThruster models.
 - [My Gatling](Eval-MyGatling): I want my own gatling gun block, using my MyThruster models, with its own ammo that hits twice as hard as the vanilla gatling ammo. Players should be able to build it in survival.
 - [My Gravity Generator](Eval-MyGravityGenerator): Make a gravity generator block from my MyThruster models. It should give normal floor gravity as soon as it is built.
 - [My Gyro](Eval-MyGyro): Make a gyroscope block from my MyThruster models.
