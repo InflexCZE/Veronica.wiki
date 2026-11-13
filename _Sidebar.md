@@ -1,5 +1,6 @@
 **[Home](Home)**
 
+- [AI providers](AI-providers)
 
 **[Skills](Skills)** (36)
 
