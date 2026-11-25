@@ -14,7 +14,7 @@ The tasks Veronica is tested on in the Editor. Each gives the modder's request, 
 - [My Container thrust](Eval-MyContainerThrust): Make my container able to thrust, like a small ion thruster.
 - [My door](Eval-MyDoor): I want a sliding door block with two leaves that slide apart. Use my MyThruster model for the frame and for both leaves.
 - [My Drill](Eval-MyDrill): Make a ship drill block from my MyThruster models.
-- [My Gatling](Eval-MyGatling): I want my own gatling gun block, using my MyThruster models, with its own ammo that hits twice as hard as the vanilla gatling ammo. Players should be able to build it in survival.
+- [My Gatling](Eval-MyGatling): I want my own gatling gun block, using my MyThruster models, with its own ammo that hits twice as hard as the vanilla gatling ammo. Players should be able to build it in survival. Its barrel should spin while it shoots; reuse the MyThruster model for the barrel too.
 - [My Gravity Generator](Eval-MyGravityGenerator): Make a gravity generator block from my MyThruster models. It should give normal floor gravity as soon as it is built.
 - [My Gyro](Eval-MyGyro): Make a gyroscope block from my MyThruster models.
 - [My Landing Gear](Eval-MyLandingGear): Make a landing gear block from my MyThruster models.

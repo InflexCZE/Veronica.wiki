@@ -4,6 +4,6 @@
 
 **[Skills](Skills)** (36)
 
-**[Game knowledge](Game-knowledge)** (55)
+**[Game knowledge](Game-knowledge)** (56)
 
 **[Eval tasks](Eval-tasks)** (39)
